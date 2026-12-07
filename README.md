@@ -1,4 +1,4 @@
-<div align="center"> <img src="assets/logo.jpg" alt="Prometheus Squad" width="220" />
+<div align="center"> <img src="logo.jpg" alt="Prometheus Squad" width="220" />
 Prometheus Squad
 Estudos • Inovação • Impacto
 
