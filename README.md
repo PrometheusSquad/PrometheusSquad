@@ -1,4 +1,5 @@
-<div align="center"> <img src="logo.jpg" alt="Prometheus Squad" width="200" />
+<div align="center"> <img src="logo.jpg" alt="Prometheus Squad" width="200" style="border-radius: 10px" />
+<br>
 Prometheus Squad
 Estudos • Inovação • Impacto
 "Pegaremos o fogo do Olimpo e traremos à humanidade a chama do conhecimento."
